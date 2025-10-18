@@ -1,0 +1,28 @@
+# Plik konfiguracyjny z hasłami
+.env
+.env.docker
+
+# Pliki tymczasowe/robocze IDE
+*.swp
+*.swo
+*.idea
+.vscode/
+*.bak
+
+# Binarne Go
+bin/
+*.exe
+*.out
+*.test
+
+# Logi
+*.log
+
+# Kompilacje/testy
+coverage.out
+
+# Pliki/v katalogi generowane przez Go
+vendor/
+
+# Pliki Docker z danymi
+mongodb_data/
